@@ -1,0 +1,33 @@
+INSTRUCCIONES DE EJECUCIÓN DEL PROYECTO
+
+REQUISITOS
+XAMPP 8.2.12 (Testeado en Windows)
+PHP 8.2.12 (Incluido en XAMPP)
+PostgreSQL 17.6 (Testeado en Windows)
+
+INSTALACIÓN Y CONFIGURACIÓN XAMPP
+Descargar XAMPP desde el sitio oficial:
+https://www.apachefriends.org/index.html
+
+Para la instalación de XAMPP, se puede desmarcar todas las casillas opcionales sin problema, solo necesitamos apache y PHP
+
+Se debe mover el proyecto a la carpeta "C:\xampp\htdocs" puedes ingresar directamente a la carpeta xampp presionando el boton "Explorer" a la derecha de la interfaz.
+
+HABILITAR PostgreSQL en XAMPP
+Podemos acceder a php.ini en la interfaz de XAMPP, en la fila del modulo Apache, presionar el boton "Config", y desde este seleccionar php.ini
+Luego se debe buscar (Control + B en caso de bloc de notas) y descomentar (eliminar el ; al inicio) las siguientes líneas: 
+extension=pgsql
+extension=pdo_pgsql
+
+Abrir XAMPP en caso de no tenerlo abierto, e iniciar el modulo Apache, el proyecto ya deberia estar siendo servido y se puede encontrar en el siguiente enlace:
+http://localhost/desis_test
+
+CONFIGURACIÓN BASE DE DATOS
+Se debe copiar el archivo config.example.php y renombrarlo a config.php
+Luego editar el archivo config.php con los parámetros de conexión locales de PostgreSQL
+Ejecutar queries SQL incluidas en el proyecto en su respectivo servidor de base de datos:
+SQL/schema.sql (Schema, tablas y referencias)
+SQL/initial_data.sql (Datos de prueba iniciales)
+
+Enlace para acceder desde navegador web:
+http://localhost/desis_test
